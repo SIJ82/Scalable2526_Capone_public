@@ -1,3 +1,5 @@
+# Progetto Scalable and Cloud Programming - Analisi Co-occorrenze Terremoti
+Autore : Capone Orazio Andrea
 ## Istruzioni per la compilazione
 Nella directory del progetto per compilare eseguire
 
