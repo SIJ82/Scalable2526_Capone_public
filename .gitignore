@@ -1,0 +1,9 @@
+project
+target
+*.jar
+dataset-earthquakes-full.csv
+.idea
+.bsp
+*.crc
+
+log_completo.txt
